@@ -5,5 +5,3 @@ const _0x4191cc=_0xef2d;(function(_0x254811,_0x12ab15){const _0x264576=_0xef2d,_
 
 
 
-
-/* https://js-obfuscator.net/ */
