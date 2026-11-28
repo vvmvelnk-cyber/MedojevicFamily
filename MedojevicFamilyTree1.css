@@ -295,8 +295,7 @@ hr {
     }
 
     .slider-track img {
-        width: 530px;
-        height: 355px;
+        width: 311px;
         object-fit: cover;
         margin: 5px;
         border-radius: 6px;
@@ -306,14 +305,19 @@ hr {
     .btn {
         position: absolute;
         top: 50%;
+        height: 30px;
+        width: 30px;
         transform: translateY(-50%);
         background: rgba(250, 250, 250, 0.8);
         color: #113;
         border: none;
-        padding: 10px;
+        padding: 0 10px;
         cursor: pointer;
         z-index: 2;
         border-radius: 50%;
+        font-size: 20px;
+        align-items: center;        /* Vertically center content */
+        justify-content: center;
     }
 
     .btn:hover {
@@ -326,7 +330,7 @@ hr {
     }
 
     .btn-right {
-        right: 10px;
+        right: 12px;
     }
 
 i {
